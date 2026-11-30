@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy · x-agent-orch</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <nav><a href="./">Home</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></nav>
+  <h1>x-agent-orch Privacy Policy</h1>
+  <p class="muted">Last updated: November 30, 2026</p>
+
+  <p>x-agent-orch ("the app") is a personal, self-hosted desktop application that runs on the user's own computer.
+  The developers do not operate any server for the app and never receive the user's data. This policy explains what
+  data the app accesses, how it is used, stored and shared, and how to delete it.</p>
+
+  <h2>1. Data the app accesses</h2>
+  <p>Only if the user connects a Google account, and only with the permissions the user grants on Google's consent
+  screen:</p>
+  <ul>
+    <li><strong>Gmail</strong> (<code>gmail.readonly</code>, <code>gmail.compose</code>, <code>gmail.modify</code>):
+      email headers (sender, recipients, subject, date), message bodies, labels, thread identifiers and attachments
+      the user chooses to open; drafts and messages the user writes in the app.</li>
+    <li><strong>Google Chat</strong> (spaces, messages, reactions): names of spaces and participants, message text,
+      attachments the user chooses to open, and reactions.</li>
+    <li><strong>Google Meet</strong> (<code>meetings.space.created</code>): only to create a meeting space when the
+      user asks for a meeting link.</li>
+    <li><strong>Basic profile</strong> (<code>userinfo.email</code>): the user's email address, used to open Google
+      links in the correct account.</li>
+  </ul>
+
+  <h2>2. How the data is used</h2>
+  <ul>
+    <li>To display the user's emails and chat messages on the app's local work board and notify the user of new ones.</li>
+    <li>To perform actions the user requests or configures: reply, save a draft, send, react, mark as read, archive,
+      move to trash, or create a Meet link.</li>
+    <li>Optionally, if the user configures it, to pass a message's text to an AI agent that the user installed and
+      chose (for example to classify a message or draft a reply). That agent runs under the user's own account and
+      configuration.</li>
+  </ul>
+  <p>Google user data is <strong>not</strong> used for advertising, is <strong>not</strong> sold, and is
+  <strong>not</strong> used to develop, improve or train generalized AI or machine-learning models.</p>
+
+  <h2>3. Storage and security</h2>
+  <ul>
+    <li>All data is stored locally on the user's computer, in the app's data folder (by default <code>~/.xao</code>).</li>
+    <li>OAuth tokens and other credentials are encrypted at rest with AES-256-GCM using a key stored on the user's computer.</li>
+    <li>Communication with Google APIs uses HTTPS.</li>
+  </ul>
+
+  <h2>4. Sharing</h2>
+  <p>The developers never receive Google user data. The app does not share it with third parties, except with the AI
+  agent the user explicitly chooses in section 2, at the user's request.</p>
+
+  <h2>5. Retention and deletion</h2>
+  <ul>
+    <li>Received messages are kept locally for up to 30 days; completed board cards for up to 90 days.</li>
+    <li>Deleting a connection in the app deletes its credentials, messages and cards.</li>
+    <li>The user can revoke the app's access at any time at
+      <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+    <li>Deleting the app's data folder removes all stored data.</li>
+  </ul>
+
+  <h2>6. Google API Services User Data Policy</h2>
+  <p>x-agent-orch's use and transfer of information received from Google APIs to any other app will adhere to the
+  <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
+  including the Limited Use requirements.</p>
+
+  <h2>7. Changes and contact</h2>
+  <p>Changes to this policy will be published on this page with a new date. Contact:
+  <a href="https://github.com/joacovela16">github.com/joacovela16</a>.</p>
+
+  <h2>Resumen en español</h2>
+  <p>La app corre en tu computadora y los desarrolladores nunca reciben tus datos. Con tu permiso lee correos de Gmail
+  y mensajes de Google Chat para mostrarlos en el tablero local y hacer lo que vos pidas (responder, marcar como leído,
+  archivar, etc.). Todo se guarda en tu equipo, con las credenciales cifradas; no se vende, no se usa para publicidad
+  ni para entrenar modelos de IA. Podés revocar el acceso en
+  <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a> y borrar la conexión en la app.</p>
+</main>
+</body>
+</html>
